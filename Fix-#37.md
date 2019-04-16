@@ -34,4 +34,5 @@
 - [ ] Unit tests
 
 ## Memo
+- [hyper](https://github.com/hyperium/hyper)
 - https://github.com/coilhq/interledger-relay/blob/master/crates/interledger-relay/src/combinators/limit_stream.rs
