@@ -1,6 +1,7 @@
 [Check max data size and ILP address length #37](https://github.com/emschwartz/interledger-rs/issues/37)
 
 ## Learn Rust
+[Rustの日本語ドキュメント](https://doc.rust-jp.rs/)
 - [x] Variable and Mutability
 - [x] Types
 - [x] Flow Control
