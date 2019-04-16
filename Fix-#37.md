@@ -28,3 +28,7 @@
 ## interledger-rs reading
 - [ ] Where is the connection?
 - [ ] Where is the stream?
+
+## Fix
+- [ ] Implementation
+- [ ] Unit tests
