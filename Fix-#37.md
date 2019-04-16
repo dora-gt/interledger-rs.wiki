@@ -17,6 +17,7 @@
   - [x] Result
   - [x] ? (delegating error)
 - [x] Generic, Trait, Lifetime
+- [ ] Other ADVANCED features (learn later if needed)
 
 ## Learn specs
 - [x] [InterledgerProtocol.asn](https://github.com/interledger/rfcs/blob/master/asn1/InterledgerProtocol.asn)
