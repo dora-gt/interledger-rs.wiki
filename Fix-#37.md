@@ -1,4 +1,4 @@
-[#37](https://github.com/emschwartz/interledger-rs/issues/37)
+[Check max data size and ILP address length #37](https://github.com/emschwartz/interledger-rs/issues/37)
 
 ## Learn Rust
 - [x] Variable and Mutability
