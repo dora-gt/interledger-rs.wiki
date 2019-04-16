@@ -18,4 +18,10 @@
   - [x] ? (delegating error)
 - [x] Generic, Trait, Lifetime
 
+## Learn specs
+- [x] [InterledgerProtocol.asn](https://github.com/interledger/rfcs/blob/master/asn1/InterledgerProtocol.asn)
+- [x] [InterledgerTypes.asn](https://github.com/interledger/rfcs/blob/master/asn1/InterledgerTypes.asn)
+
 ## interledger-rs reading
+- [ ] Where is the connection?
+- [ ] Where is the stream?
