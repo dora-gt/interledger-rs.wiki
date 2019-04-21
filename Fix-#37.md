@@ -18,6 +18,9 @@
   - [x] Result
   - [x] ? (delegating error)
 - [x] Generic, Trait, Lifetime
+- [x] Closure (move, Fn, FnMut, FnOnce, Cacher)
+- [x] Iterator (zip, map, filter, sum, skip, collect, into_iter, iter_mut)
+- [x] Cargo
 - [ ] Other ADVANCED features (learn later if needed)
 - [x] How to add a GitHub project crates as a dependency
   - [rustでgithub上のクレートを依存関係に指定する](https://qiita.com/kanna/items/be3d4deaa1d6ab13db26)
