@@ -55,4 +55,6 @@
 - [tokio-executor](https://github.com/tokio-rs/tokio/)
 - https://github.com/coilhq/interledger-relay/blob/master/crates/interledger-relay/src/combinators/limit_stream.rs
   - Can't use it because interledger_relay::combinators is a private module
-- [futures](https://docs.rs/futures/)
+- future
+  - [futures site](https://rust-lang-nursery.github.io/futures-rs/)
+  - [futures docs](https://docs.rs/futures/)
