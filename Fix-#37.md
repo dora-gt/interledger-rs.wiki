@@ -52,9 +52,11 @@
 
 ## Memo
 - [hyper](https://github.com/hyperium/hyper)
-- [tokio-executor](https://github.com/tokio-rs/tokio/)
 - https://github.com/coilhq/interledger-relay/blob/master/crates/interledger-relay/src/combinators/limit_stream.rs
   - Can't use it because interledger_relay::combinators is a private module
+- tokio
+  - [tokio site](https://tokio.rs/)
+  - [tokio docs](https://tokio.rs/docs/overview/)
 - future
   - [futures site](https://rust-lang-nursery.github.io/futures-rs/)
   - [futures docs](https://docs.rs/futures/)
