@@ -30,27 +30,28 @@
   - [rustでgithub上のクレートを依存関係に指定する](https://qiita.com/kanna/items/be3d4deaa1d6ab13db26)
 
 ## Learn Futures
-- [ ] What is Futures for?
-- [ ] What does it offer?
+- [x] What is Futures for?
+- [x] What does it offer?
 
 ## Learn Tokio
-- [ ] What is Tokio for?
-- [ ] What does it offer?
+- [x] What is Tokio for?
+- [x] What does it offer?
 
 ## Learn specs
 - [x] [InterledgerProtocol.asn](https://github.com/interledger/rfcs/blob/master/asn1/InterledgerProtocol.asn)
 - [x] [InterledgerTypes.asn](https://github.com/interledger/rfcs/blob/master/asn1/InterledgerTypes.asn)
 
 ## interledger-rs reading
-- [ ] Where is the connection?
-  - [interledger-btp/src/server.rs](https://github.com/emschwartz/interledger-rs/blob/es-summit-demo/crates/interledger-btp/src/server.rs)
-- [ ] Where is the stream?
+- [x] Where is the connection?
+- [x] Where is the stream?
 
 ## Fix
-- [ ] Implementation
+- [x] Implementation
   - [interledger-btp/src/server.rs#L53](https://github.com/emschwartz/interledger-rs/blob/es-summit-demo/crates/interledger-btp/src/server.rs#L53)
   - [interledger-http/src/server.rs#L95](https://github.com/emschwartz/interledger-rs/blob/es-summit-demo/crates/interledger-http/src/server.rs#L95)
-- [ ] Unit tests
+- [x] Unit tests
+- [x] PR
+  - https://github.com/emschwartz/interledger-rs/pull/62
 
 ## Memo
 - [hyper](https://github.com/hyperium/hyper)
