@@ -4,6 +4,6 @@
 - [Check cheat sheet](https://cheats.rs/)
 
 # Pages
-- [Task List](Task List)
+- [Task List](Task-List)
 - [Contributions](Contributions)
 - [Crates used in Interledger.rs](Crates)
