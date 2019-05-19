@@ -1,4 +1,4 @@
 - [Task List](Task-List)
 - [Contributions](Contributions)
-- [Thing we should know about Rust](Things-we-should-know-about-Rust)
+- [Things we should know about Rust](Things-we-should-know-about-Rust)
 - [Crates used in Interledger.rs](Crates)
