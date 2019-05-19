@@ -1,3 +1,3 @@
-- [Fix #60](Fix-%2360)
+- [Fix #60](Fix-%2360) doing⛏
 - [Add LICENSE and CONTRIBUTING.md](https://github.com/emschwartz/interledger-rs/pull/65) merged🎉
 - [Fix #37](Fix-%2337) merged🎉
