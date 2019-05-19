@@ -1,3 +1,4 @@
 - Phantom Type
   - [幽霊型の紹介（サイバーエージェントA.J.A.社内勉強会 2016.6.23）](https://www.slideshare.net/AkinoriAbe1/aja-2016623) JA
   - [Rustで強めに型をつけるPart 1: New Type Pattern](https://keens.github.io/blog/2018/12/15/rustdetsuyomenikatawotsukerupart_1__new_type_pattern/) JA
+  - [Why PhantomData](http://troubles.md/posts/why-phantomdata/) EN
