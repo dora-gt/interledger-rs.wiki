@@ -5,6 +5,6 @@
   - It seemed that:
     - `server.rs` processes incoming data
     - `client.rs` connects to the other nodes and process its connections
-- Insert the service into each connection (probably `cli.rs`):
+- Insert the service into each connection (probably in `cli.rs`):
   1. BTP connections
   1. HTTP connections
