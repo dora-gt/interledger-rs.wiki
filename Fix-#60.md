@@ -10,4 +10,4 @@
   1. HTTP connections
 
 ### memo
-- ![warning](wiki/images/ildcp-account-warning.png)
+- ![warning](images/ildcp-account-warning.png)
