@@ -8,3 +8,6 @@
 - Insert the service into each connection (probably in `cli.rs`):
   1. BTP connections
   1. HTTP connections
+
+### memo
+- ![warning](wiki/images/ildcp-account-warning.png)
