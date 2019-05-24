@@ -58,3 +58,4 @@
 
 ## memo
 - ![warning](images/ildcp-account-warning.png)
+- `PrepareBuilder` accepts `&[u8; 32]` while `Prepare::execution_condition()` returns `&[u8]`
