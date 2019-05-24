@@ -20,6 +20,7 @@
     - `middlewareManager.startup()`
 - `middleware-manager.ts`
   - `setup` adds plug-ins for each account, and sets up `Pipelines`
+  - `startup` calls startup handlers of each account
 
 ## memo
 - ![warning](images/ildcp-account-warning.png)
