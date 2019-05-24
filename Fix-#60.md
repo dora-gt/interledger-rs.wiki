@@ -10,6 +10,7 @@
 - `echo` service responds to the address of the node
   - a sender sends an ILP prepare packet (packet `A`)
   - a receiver responds with a new ILP **prepare** packet (packet `B`) to the sender
+  - These packets should be handled before any other actual core services that make funds on-hold
 - the packet data of the prepare ILP packets is like below:
   - `A` type
     - `amount` arbitrary
