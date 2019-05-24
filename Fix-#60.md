@@ -30,9 +30,11 @@
   - throws error when the data size of ILP packet is less than 17 bytes
     - 17 bytes = `ECHOECHOECHOECHO` + `type`(0)
   - throws error when the data does not start with `ECHOECHOECHOECHO`
+  - these errors should be handled as ILP reject packets
+    -`F01_INVALID_PACKET`
 
 ### Question
-- What happens if a sender sends echo packet to a terminal receiver (not a connector)?
+- What happens if a sender sends echo packets to a terminal receiver that does not implement echo server (not a connector)?
 
 ### ILP Packet handling in `ilp-connector`
 - `index.ts`
