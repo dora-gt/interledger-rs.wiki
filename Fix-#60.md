@@ -21,6 +21,7 @@
 - `middleware-manager.ts`
   - `constructor` adds `BUILTIN_MIDDLEWARES`
     - `error-handler`, `throughput`, etc...
+    - `error-handler` is inserted first, and called first covering all the exceptions
   - `setup` adds plug-ins for each account, and sets up `Pipelines`
   - `startup` calls startup handlers of each account
 
