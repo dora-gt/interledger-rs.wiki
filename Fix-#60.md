@@ -7,14 +7,32 @@
 - [echo.ts](https://github.com/interledgerjs/ilp-connector/blob/master/src/controllers/echo.ts)
 
 ### Brief Spec
-- `echo` service responds to the address of the connector
-  - a sender sends an ILP prepare packet
-  - a receiver responds with a new ILP prepare packet to the sender
-- the data section of the prepare ILP packet is like below:
-  - `ECHOECHOECHOECHO`(16 bytes) + `UInt8` + `VarOctetString`(source address)
-- throws error when the data size of ILP packet is less than 17 bytes
-  - 17 bytes = `ECHOECHOECHOECHO` + `type`(0)
-- throws error when the data does not start with `ECHOECHOECHOECHO`
+- `echo` service responds to the address of the node
+  - a sender sends an ILP prepare packet (packet `A`)
+  - a receiver responds with a new ILP **prepare** packet (packet `B`) to the sender
+- the packet data of the prepare ILP packets is like below:
+  - `A` type
+    - `amount` arbitrary
+    - `executionCondition` arbitrary
+    - `expiresAt` arbitrary
+    - `destination` the address of the node
+    - `data`
+      - `ECHOECHOECHOECHO`(16 bytes) + `0` + `VarOctetString`(source address)
+  - `B` type
+    - `amount` the same as the received packet
+    - `executionCondition` the same as the received packet
+    - `expiresAt` arbitrary (tipically the expires of the packet - 1000 (minMessageWindow))
+    - `destination` source address that extracted from the received packet
+    - `data`
+      - `ECHOECHOECHOECHO`(16 bytes) + `1` + `VarOctetString`(source address)
+- the receiver (who receives packet `A`)
+  - responds with a `B` type packet
+  - throws error when the data size of ILP packet is less than 17 bytes
+    - 17 bytes = `ECHOECHOECHOECHO` + `type`(0)
+  - throws error when the data does not start with `ECHOECHOECHOECHO`
+
+### Question
+- What happens if a sender sends echo packet to a terminal receiver (not a connector)?
 
 ### ILP Packet handling in `ilp-connector`
 - `index.ts`
