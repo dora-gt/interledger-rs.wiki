@@ -25,7 +25,7 @@
     - `expiresAt` arbitrary (tipically the expires of the packet - 1000 (minMessageWindow))
     - `destination` source address that extracted from the received packet
     - `data`
-      - `ECHOECHOECHOECHO`(16 bytes) + `1` + `VarOctetString`(source address)
+      - `ECHOECHOECHOECHO`(16 bytes) + `1`
 - the receiver (who receives packet `A`)
   - responds with a `B` type packet
   - throws error when the data size of ILP packet is less than 17 bytes
