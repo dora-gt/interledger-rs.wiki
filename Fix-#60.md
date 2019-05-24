@@ -8,6 +8,8 @@
 
 ### Brief Spec
 - `echo` service responds to the address of the connector
+- the data section of the ILP packet is like below:
+  - `ECHOECHOECHOECHO`(16 bytes) + `UInt8` + `VarOctetString`(source address)
 - throws error when the data size of ILP packet is less than 17 bytes
   - 17 bytes = `ECHOECHOECHOECHO` + `type`(0)
 - throws error when the data does not start with `ECHOECHOECHOECHO`
