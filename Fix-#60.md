@@ -19,6 +19,8 @@
     - `accounts.connect()`
     - `middlewareManager.startup()`
 - `middleware-manager.ts`
+  - `constructor` adds `BUILTIN_MIDDLEWARES`
+    - `error-handler`, `throughput`, etc...
   - `setup` adds plug-ins for each account, and sets up `Pipelines`
   - `startup` calls startup handlers of each account
 
