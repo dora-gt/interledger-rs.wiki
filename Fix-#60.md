@@ -6,6 +6,12 @@
 - [ilp-prepare.ts](https://github.com/interledgerjs/ilp-connector/blob/master/src/controllers/ilp-prepare.ts)
 - [echo.ts](https://github.com/interledgerjs/ilp-connector/blob/master/src/controllers/echo.ts)
 
+### Brief Spec
+- `echo` service responds to the address of the connector
+- throws error when the data size of ILP packet is less than 17 bytes
+  - 17 bytes = `ECHOECHOECHOECHO` + `type`(0)
+- throws error when the data does not start with `ECHOECHOECHOECHO`
+
 ### ILP Packet handling in `ilp-connector`
 - `index.ts`
   - creates App and listen
