@@ -35,6 +35,7 @@
     - `F01_INVALID_PACKET`
 
 ### Question
+- How to pass prepare-packet from `IncomingService`?
 - What happens if a sender sends echo packets to a terminal receiver that does not implement echo server (not a connector)?
 
 ### ILP Packet handling in `ilp-connector`
