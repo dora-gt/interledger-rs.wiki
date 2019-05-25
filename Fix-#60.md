@@ -36,6 +36,7 @@
 
 ### Question
 - How to pass prepare-packet from `IncomingService`?
+- Structure of routing and outgoing services(account)?
 - What happens if a sender sends echo packets to a terminal receiver that does not implement echo server (not a connector)?
 
 ### ILP Packet handling in `ilp-connector`
