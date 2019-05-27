@@ -10,33 +10,39 @@
   - [echo.ts](https://github.com/interledgerjs/ilp-connector/blob/master/src/controllers/echo.ts)
 
 ### Brief Spec
-- `echo` service responds to the address of the node
-  - a sender sends an ILP prepare packet (packet `A`)
-  - a receiver responds with a new ILP **prepare** packet (packet `B`) to the sender
-  - These packets should be handled before any other actual core services that make funds on-hold
-- the packet data of the prepare ILP packets is like below:
-  - `A` type
+#### Outline
+  1. A sender sends a `Prepare` packet (type `Pa`) to a destination
+  2. The destination node changes the destination **to the sender**, and routes the `Prepare` packet (type `Pb`) appropriately towards the sender
+  3. The `Prepare` packet finally reaches **the sender**
+  4. If the sender can confirm that the packet is issued by itself, the sender responds with a `Fulfill` packet
+  5. The sender receives the `Fulfill` packet at last
+
+#### Detail
+- The packets should be handled before any other actual core services that make funds on-hold
+  - _Should this? have to check the implementation_
+- The packet data of the `Prepare` ILP packets is like below:
+  - `Pa` type
     - `amount` arbitrary
     - `executionCondition` arbitrary
     - `expiresAt` arbitrary
-    - `destination` the address of the node
+    - `destination` the address of the node that the sender wants to confirm to reach
     - `data`
       - `ECHOECHOECHOECHO`(16 bytes) + `0` + `VarOctetString`(source address)
-  - `B` type
+  - `Pb` type
     - `amount` the same as the received packet
     - `executionCondition` the same as the received packet
     - `expiresAt` arbitrary (tipically the expires of the packet - 1000 (minMessageWindow))
     - `destination` source address that extracted from the received packet
     - `data`
       - `ECHOECHOECHOECHO`(16 bytes) + `1`
-- the receiver (who receives packet `A`)
-  - responds with a `B` type packet
+- The receiver (who is destined by packet `Pa`)
+  - sends a `Pb` type packet appropriately
+    - changing the destination to the address of the sender, extrating from `data` section of the `Pa` packet
   - throws error when the data size of ILP packet is less than 17 bytes
     - 17 bytes = `ECHOECHOECHOECHO` + `type`(0)
   - throws error when the data does not start with `ECHOECHOECHOECHO`
   - these errors should be handled as ILP reject packets
     - `F01_INVALID_PACKET`
-
 ### Question
 - How to pass prepare-packet from `IncomingService`?
 - Structure of routing and outgoing services(account)?
