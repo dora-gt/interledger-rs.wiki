@@ -2,9 +2,12 @@
 - Make a module of `echo.rs` in `interledger-service-util` crate
 - Insert the service into [node.rs](https://github.com/emschwartz/interledger-rs/blob/c8baf4d8db35d5a4dc3468a0f5ebb11adf9bc95a/crates/interledger/src/node.rs#L183)
 
-## Must-learn Specs 
-- [ilp-prepare.ts](https://github.com/interledgerjs/ilp-connector/blob/master/src/controllers/ilp-prepare.ts)
-- [echo.ts](https://github.com/interledgerjs/ilp-connector/blob/master/src/controllers/echo.ts)
+## Must-learn Specs
+- interledger.rs
+  - [interledger-btp/service.rs](https://github.com/emschwartz/interledger-rs/blob/master/crates/interledger-btp/src/service.rs)
+- interledger.js
+  - [ilp-prepare.ts](https://github.com/interledgerjs/ilp-connector/blob/master/src/controllers/ilp-prepare.ts)
+  - [echo.ts](https://github.com/interledgerjs/ilp-connector/blob/master/src/controllers/echo.ts)
 
 ### Brief Spec
 - `echo` service responds to the address of the node
