@@ -32,7 +32,7 @@
     - `amount` the same as the received packet
     - `executionCondition` the same as the received packet
     - `expiresAt` arbitrary (tipically the expires of the packet - 1000 (minMessageWindow))
-    - `destination` source address that extracted from the received packet
+    - `destination` source address that can be extracted from the received packet
     - `data`
       - `ECHOECHOECHOECHO`(16 bytes) + `1`
 - The receiver (who is destined by packet `Pa`)
