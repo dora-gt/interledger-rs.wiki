@@ -19,7 +19,7 @@
 
 #### Detail
 - The packets should be handled before any other actual core services that make funds on-hold
-  - _Should this? have to check the implementation_
+  - _Should they? have to check the implementation_
 - The packet data of the `Prepare` ILP packets is like below:
   - `Pa` type
     - `amount` arbitrary
