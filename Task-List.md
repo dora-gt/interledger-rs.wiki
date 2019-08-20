@@ -1,4 +1,1 @@
-- [ ] [Add echo protocol handler #60](https://github.com/emschwartz/interledger-rs/issues/60)
-- [ ] [Listen for incoming packets over BTP and HTTP on same port #39](https://github.com/emschwartz/interledger-rs/issues/39)
-- [ ] [Improve ILP-over-HTTP Auth #531](https://github.com/interledger/rfcs/pull/531)
-- [ ] [Stream: Limit # of packets in flight #50](https://github.com/emschwartz/interledger-rs/issues/50)
+- #113
