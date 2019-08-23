@@ -12,3 +12,7 @@
 - [#206 Allow env vars to override config file values](https://github.com/interledger-rs/interledger-rs/issues/206)
 - [#171 Use gumdrop or structopt for CLI option parsing](https://github.com/interledger-rs/interledger-rs/issues/171)
 
+memo
+```
+help: message: default_value is meaningless for bool
+```
