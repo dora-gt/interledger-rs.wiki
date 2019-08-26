@@ -1,9 +1,8 @@
 ### Backlog
-- [#179 Distribute pre-built binaries and/or allow examples to use Docker](https://github.com/interledger-rs/interledger-rs/issues/179) 1
 - [#198 Make `.md`s testable](https://github.com/interledger-rs/interledger-rs/issues/198) 2
 
 ### Doing
-none
+- [#179 Distribute pre-built binaries and/or allow examples to use Docker](https://github.com/interledger-rs/interledger-rs/issues/179) 1
 
 ### Done
 - [#113 Fix --version flag in CLI](https://github.com/interledger-rs/interledger-rs/issues/113) 0.5
