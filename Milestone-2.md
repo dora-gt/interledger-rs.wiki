@@ -2,7 +2,6 @@
 - [#198 Make `.md`s testable](https://github.com/interledger-rs/interledger-rs/issues/198) 2
 
 ### Doing
-- Refactoring of CLI
 - [#179 Distribute pre-built binaries and/or allow examples to use Docker](https://github.com/interledger-rs/interledger-rs/issues/179) 1
 
 ### Done
