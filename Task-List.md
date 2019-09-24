@@ -3,7 +3,9 @@
 
 ## Pending
 - [Write a guide describing how to use interledger.rs to connect to the testnet #262](https://github.com/interledger-rs/interledger-rs/issues/262)
+    - Till the Xpring testnet site gets done
 - [Provide instructions Settlement Engine configuration #263](https://github.com/interledger-rs/interledger-rs/issues/263)
+    - Confirming the direction
 
 ## Backlog
 - [Should we make the API field names more consistent with the node configuration? #286](https://github.com/interledger-rs/interledger-rs/issues/286)
