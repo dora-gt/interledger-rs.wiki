@@ -9,6 +9,8 @@
     - Till the Xpring testnet site gets done
 - [Provide instructions Settlement Engine configuration #263](https://github.com/interledger-rs/interledger-rs/issues/263)
     - Confirming the direction
+- [Make `.md`s testable #198](https://github.com/interledger-rs/interledger-rs/issues/198)
+    - Prioritizing hackathon tasks. They should be done first.
 
 ## Backlog
 
