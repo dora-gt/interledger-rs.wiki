@@ -3,7 +3,7 @@
 
 ## Pending
 - [Improve HTTP responses #250](https://github.com/interledger-rs/interledger-rs/issues/250)
-    - Doing #286 and #313 first.
+    - Doing #262 first.
 - [Provide instructions Settlement Engine configuration #263](https://github.com/interledger-rs/interledger-rs/issues/263)
     - Confirming the direction
 - [Make `.md`s testable #198](https://github.com/interledger-rs/interledger-rs/issues/198)
