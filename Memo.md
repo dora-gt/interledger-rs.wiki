@@ -4,3 +4,4 @@
  correct? or not.
     - Seems that it makes the test process live forever even if the tests failed.
 - `put_accounts_username` resets settings if some fields are not given. Is this desired behavior?
+- `balance` returns String, which looks a bit weird.
