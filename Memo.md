@@ -1,4 +1,5 @@
 - `AccountDetails` should accept `RoutingRelation` as `enum` (Should deserialize)
+    - Now it fails with `Internal Server Error`, which is not good.
 - Is [three_nodes.rs](https://github.com/interledger-rs/interledger-rs/blob/master/crates/ilp-node/tests/three_nodes.rs#L36) 
  correct? or not.
     - Seems that it makes the test process live forever even if the tests failed.
