@@ -1,1 +1,2 @@
 - `AccountDetails` should accept `RoutingRelation`
+- [three_nodes.rs](https://github.com/interledger-rs/interledger-rs/blob/master/crates/ilp-node/tests/three_nodes.rs#L36) is correct? or not.
