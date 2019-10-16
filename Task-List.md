@@ -1,20 +1,16 @@
 ## Doing
-- [Write a guide describing how to use interledger.rs to connect to the testnet #262](https://github.com/interledger-rs/interledger-rs/issues/262)
+- ...
 
 ## Pending
+- [Incoming and outgoing tokens should match #357](https://github.com/interledger-rs/interledger-rs/issues/357)
+    - [There are discussions around BTP auth](https://interledger.slack.com/archives/CHQ9BCQ0Y/p1571237510024800).
+    - It seems better to do this later.
 - [Improve HTTP responses #250](https://github.com/interledger-rs/interledger-rs/issues/250)
-    - Doing #262 first.
-- [Provide instructions Settlement Engine configuration #263](https://github.com/interledger-rs/interledger-rs/issues/263)
-    - Confirming the direction
+    - Waiting for gakonst to review.
+    - Also maybe having Evan's review is better because I moved `error` module into `interledger-http`
 - [Make `.md`s testable #198](https://github.com/interledger-rs/interledger-rs/issues/198)
-    - Prioritizing hackathon tasks. They should be done first.
-
-## Done
-- [Should we make the API field names more consistent with the node configuration? #286](https://github.com/interledger-rs/interledger-rs/issues/286)
-- [Use Secret types in the API structs](https://github.com/interledger-rs/interledger-rs/issues/313)
-
+    - Waiting for the decision of [Switch to Github Actions #399](https://github.com/interledger-rs/interledger-rs/pull/399)
+    - If we move to GitHub actions, I have to change the structure.
 
 ## Backlog
-
-
-[Milestone 2](Milestone-2)
+https://github.com/interledger-rs/interledger-rs/projects/3
