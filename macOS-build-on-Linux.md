@@ -1,3 +1,4 @@
 - https://wapl.es/rust/2019/02/17/rust-cross-compile-linux-to-macos.html
 - https://github.com/autozimu/docker-rust-cross-for-macos/blob/master/Dockerfile
 - https://github.com/tpoechtrager/osxcross
+- https://github.com/github-changelog-generator/github-changelog-generator
