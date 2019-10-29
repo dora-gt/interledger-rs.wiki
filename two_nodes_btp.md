@@ -6,6 +6,7 @@ Suspicious
 ```
 
 Success case log
+https://github.com/dora-gt/interledger-rs-backyard/blob/master/quality-assurance/issue-%23464/two_nodes_btp_logs/9.log
 ```
 [2m2019-10-29T09:38:11.088658+00:00 [0m[35mTRACE[0m interledger_btp::service: Got incoming Prepare packet on request ID: 1802866474 Prepare { destination: Address("example.parent.a_on_b.alice_on_a.2sHUyzgUZw7BLNHiniKDpQOyT1r0OCwy4L9_gsD4pBg"), amount: 2000, expires_at: "2019-10-29T09:38:40.083+00:00", execution_condition: "e0bad12bb1e0f7e4c9e34a21122579b654fbf4763f4e6bbbbdd64d9ef0446951", data_length: 68 }    
 [2m2019-10-29T09:38:11.088903+00:00 [0m[35mTRACE[0m interledger_btp::service: Handling incoming request 1802866474 from account: b_on_a (id: a13227c6-36cf-4b8f-aff9-a7cde3c3e365)    
@@ -16,6 +17,7 @@ Success case log
 ```
 
 Failure case log
+https://github.com/dora-gt/interledger-rs-backyard/blob/master/quality-assurance/issue-%23464/two_nodes_btp_logs/10.log
 ```
 [2m2019-10-29T09:38:12.891695+00:00 [0m[35mTRACE[0m interledger_btp::service: Got incoming Prepare packet on request ID: 2456425636 Prepare { destination: Address("example.parent.a_on_b.alice_on_a.0PaNXH-rmwzw87jpA4wLvtUrVKaFLkivJ0yLWGMJAAc"), amount: 2000, expires_at: "2019-10-29T09:38:41.886+00:00", execution_condition: "5067804647c93916c707d2edec18c3c72d9b4cf6bcae9671500acf13f6da058b", data_length: 68 }    
 [2m2019-10-29T09:38:12.891934+00:00 [0m[35mTRACE[0m interledger_btp::service: Handling incoming request 2456425636 from account: b_on_a (id: 21e40d70-895c-44a2-96a7-9d1ad9d86a15)    
