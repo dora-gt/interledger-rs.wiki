@@ -40,4 +40,7 @@ This is strange.
 [2m2019-10-29T09:38:12.870194+00:00 [0m[34mDEBUG[0m interledger_ccp::server: Setting new route for prefix: example.parent.a_on_b.alice_on_a -> Account: b_on_a (id: 21e40d70-895c-44a2-96a7-9d1ad9d86a15) 
 ```
 
-`example.parent.a_on_b.alice_on_a` is routed to `b_on_a`??
+`example.parent.a_on_b.alice_on_a` is routed to `b_on_a`?? As the result, the routing table gets broken.
+```
+[2m2019-10-29T09:38:12.872139+00:00 [0m[35mTRACE[0m interledger_store_redis::store: Routing table is: {b"example.parent": AccountId(21e40d70-895c-44a2-96a7-9d1ad9d86a15), b"": AccountId(21e40d70-895c-44a2-96a7-9d1ad9d86a15), b"example.parent.a_on_b.alice_on_a": AccountId(21e40d70-895c-44a2-96a7-9d1ad9d86a15), b"local.host.b_on_a": AccountId(21e40d70-895c-44a2-96a7-9d1ad9d86a15), b"local.host.alice_on_a": AccountId(30c2bd51-32d9-45c2-aee5-1fee7744ad18)}
+```
