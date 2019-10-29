@@ -36,6 +36,8 @@ In the faulure case, the account `b_on_a` is `21e40d70-895c-44a2-96a7-9d1ad9d86a
 and the incoming packet for `alice_on_a` is routed to account `21e40d70-895c-44a2-96a7-9d1ad9d86a15`.
 This is strange.
 
+- `Setting new route for prefix: example.parent.a_on_b.alice_on_a -> Account: b_on_a`
+
 ```
 [2m2019-10-29T09:38:12.870194+00:00 [0m[34mDEBUG[0m interledger_ccp::server: Setting new route for prefix: example.parent.a_on_b.alice_on_a -> Account: b_on_a (id: 21e40d70-895c-44a2-96a7-9d1ad9d86a15) 
 ```
