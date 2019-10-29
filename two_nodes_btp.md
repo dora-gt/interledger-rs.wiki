@@ -46,3 +46,8 @@ This is strange.
 ```
 [2m2019-10-29T09:38:12.872139+00:00 [0m[35mTRACE[0m interledger_store_redis::store: Routing table is: {b"example.parent": AccountId(21e40d70-895c-44a2-96a7-9d1ad9d86a15), b"": AccountId(21e40d70-895c-44a2-96a7-9d1ad9d86a15), b"example.parent.a_on_b.alice_on_a": AccountId(21e40d70-895c-44a2-96a7-9d1ad9d86a15), b"local.host.b_on_a": AccountId(21e40d70-895c-44a2-96a7-9d1ad9d86a15), b"local.host.alice_on_a": AccountId(30c2bd51-32d9-45c2-aee5-1fee7744ad18)}
 ```
+
+It should be like:
+```
+Setting new route for prefix: example.parent.a_on_b.alice_on_a -> Account: alice_on_a (id: d83e9f90-91e1-4e33-9e6e-15531b5bd1ee) 
+```
