@@ -1,2 +1,2 @@
-- [two_nodes_btp]
-- [three_nodes]
+- [two_nodes_btp](two_nodes_btp)
+- [three_nodes](three_nodes)
