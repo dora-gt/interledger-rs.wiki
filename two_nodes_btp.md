@@ -51,3 +51,10 @@ It should be like:
 ```
 Setting new route for prefix: example.parent.a_on_b.alice_on_a -> Account: alice_on_a (id: d83e9f90-91e1-4e33-9e6e-15531b5bd1ee) 
 ```
+
+***
+
+This is strange because at this point, it should know local.host.b_on_a is `example.parent`.
+```
+[2m2019-10-30T05:23:37.423822+00:00 [0m[35mTRACE[0m interledger_store_redis::store: Loaded routes from redis. Static routes: [], default route: Some(AccountId(6672869f-0319-44e1-97f3-961f4a1fe6a7)), other routes: [("local.host.b_on_a", AccountId(6672869f-0319-44e1-97f3-961f4a1fe6a7)), ("example.parent.a_on_b.alice_on_a", AccountId(6013ac52-7f19-4c44-af2c-c898b0de625a))]    
+```
