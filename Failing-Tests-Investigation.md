@@ -1,3 +1,3 @@
 - [two_nodes_btp](two_nodes_btp)
-- [two_nodes_btp (2)](/two_nodes_btp-(2))
+- [two_nodes_btp (2)](two_nodes_btp-(2))
 - [three_nodes](three_nodes)
